@@ -11,6 +11,10 @@ ol[class] {
   padding: 0;
 }
 
+a {
+  background-color: transparent;
+}
+
 /* Убираем внешние отступы */
 body,
 h1,
@@ -45,10 +49,7 @@ ol[class] {
   list-style: none;
 }
 
-/* Элементы a, у которых нет класса, сбрасываем до дефолтных стилей */
-a:not([class]) {
-  text-decoration-skip-ink: auto;
-}
+
 
 /* Упрощаем работу с изображениями */
 img {
@@ -110,6 +111,11 @@ ul.navigation li {
   gap: 88px;
 }
 
+.blockToo a {
+  color: #F0F0F0;
+  text-decoration: none;
+}
+
 .registr {
   background: #4262FF;
   border: 1px solid #4262FF;
@@ -153,7 +159,11 @@ ul.navigation li {
   background: #4262FF;
   border: 1px solid #4262FF;
   border-radius: 32px;
+}
+
+.output a {
   color: #F0F0F0;
+  text-decoration: none;
 }
 
 .post-1 .description__free {
@@ -378,6 +388,11 @@ ul.navigation li {
   text-decoration: underline;
 }
 
+.block1 p>a {
+  color: #000000;
+  text-decoration: none;
+}
+
 .characteristics .block1 {
   max-width: 525px;
   margin: 0 auto;
@@ -426,6 +441,10 @@ ul.navigation li {
 
 }
 
+.reviews__settings .history a {
+  text-decoration: none;
+}
+
 .reviews {
   padding-top: 100px;
   display: flex;
@@ -450,6 +469,18 @@ ul.navigation li {
 .reviews h3 {
   color: #0500388f;
   font-size: 14px;
+}
+
+.reviews1 {
+  box-shadow: 5px 5px rgba(0, 0, 0, 0.089);
+}
+
+.reviews2 {
+  box-shadow: 5px 5px rgba(0, 0, 0, 0.096);
+}
+
+.reviews3 {
+  box-shadow: 5px 5px rgba(0, 0, 0, 0.103);
 }
 
 .history {
@@ -497,6 +528,12 @@ ul.navigation li {
   font-size: 18px;
   color: rgba(255, 255, 255, 0.6);
   padding-bottom: 40px;
+
+}
+
+.users p>a.sell {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.6);
 }
 
 .users .registration {
@@ -510,9 +547,20 @@ ul.navigation li {
   margin: 0 auto;
 }
 
+.users .registration a {
+  color: #F0F0F0;
+  text-decoration: none;
+}
+
 footer {
   padding: 40px 20px;
   background-color: #050038;
+}
+
+
+.columns p>a {
+  color: #F0F0F0;
+  text-decoration: none;
 }
 
 .columns {
@@ -555,6 +603,8 @@ footer {
 
 .svg_li a {
   padding: 10px;
+  color: #F0F0F0;
+  text-decoration: none;
 }
 
 .text_li {
@@ -567,6 +617,11 @@ footer {
   font-size: 16px;
 }
 
+.text_li p>a {
+  color: #F0F0F0;
+  text-decoration: none;
+}
+
 .qualitymark {
   display: flex;
   padding-top: 30px;
@@ -575,4 +630,13 @@ footer {
 
 .qualitymark a {
   padding: 0px 10px;
+  color: #F0F0F0;
+  text-decoration: none;
 }
+
+
+
+
+/*<a href=""></a>
+color: #F0F0F0;
+text-decoration: none;*/
