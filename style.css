@@ -325,9 +325,80 @@ ul.navigation li {
   text-decoration: underline;
 }
 
+.characteristics{
+  margin: 0 auto;
+  background-color: #FFD02F;
+  text-align:center;
+}
 
 
 
+.block__characteristics{
+  display: grid;
+  grid-template-areas: "content2 content3 content4" 
+                       "content5 content6 content7";           
+  grid-template-columns: 1fr 1fr 1fr;  
+  grid-template-rows: 1fr 1fr;
+  align-items: center;
+  padding: 5px;
+  width: 1120px;
+  max-height: 1100px ;
+  grid-column-gap: 40px;
+  grid-row-gap: 150px;
+  padding-bottom: 100px;
+}
 
+.block__characteristics img{
+  margin: 0 auto;
+}
+.characteristics h1{
+  font-size: 48px;
+  text-align: center;
+  align-self: center; 
+}
 
+.block__characteristics h2{
+  font-size: 18px;
+  justify-self: center;
+}
 
+.block__characteristics p{
+  font-size: 18px;
+  text-align: center;
+  text-decoration: underline;
+}
+
+.characteristics .block1{
+  max-width: 525px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 118px 0px 118px 0px;
+  
+}
+.characteristics .block2{
+  grid-area: content2;
+  height: 100%;   
+
+}
+.characteristics .block3{
+  grid-area: content3;
+  height: 100%;
+  justify-self: center;
+}
+.characteristics .block4{
+  grid-area: content4;
+  height: 100%;
+}
+.characteristics .block5{
+  grid-area: content5;
+  height: 100%;
+}
+.characteristics .block6{
+  grid-area: content6;
+  height: 100%;
+  justify-self: center;
+}
+.characteristics .block7{
+  grid-area: content7;
+  height: 100%;
+}
