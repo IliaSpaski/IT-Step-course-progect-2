@@ -177,48 +177,54 @@ ul.navigation li {
   display: flex;
   justify-content: center;
 }
-.description__content{
+
+.description__content {
   display: grid;
-  grid-template-areas: "content1 content2"  
-                       "content3 content4";           
-  grid-template-columns: 1fr 1fr;  
+  grid-template-areas: "content1 content2"
+    "content3 content4";
+  grid-template-columns: 1fr 1fr;
   grid-template-rows: 1fr 1fr;
   align-items: center;
   padding: 5px;
 }
 
-.description__content h1{
+.description__content h1 {
   max-width: 455px;
   font-size: 48px;
 }
-.description__content p{
+
+.description__content p {
   padding-top: 19px;
   max-width: 430px;
   font-size: 18px;
   padding-bottom: 40px;
 }
 
-.description__content a{
+.description__content a {
   color: #4262FF;
   text-decoration: underline;
 }
-.description__content1{
+
+.description__content1 {
   grid-area: content1;
 }
-.description__content2{
+
+.description__content2 {
   grid-area: content2;
 }
-.description__content3{
+
+.description__content3 {
   grid-area: content3;
 }
-.description__content4{
+
+.description__content4 {
   width: 432px;
   grid-area: content4;
   margin-left: auto;
 
 }
 
-.img1{
+.img1 {
   animation-name: grow;
   animation-duration: 3s;
   animation-timing-function: ease-in-out;
@@ -229,39 +235,41 @@ ul.navigation li {
   0% {
     transform: scale(1);
   }
-  50%{
+
+  50% {
     transform: scale(0.9);
   }
+
   100% {
     transform: scale(1);
   }
 }
 
-.example__content{
+.example__content {
   padding-top: 148px;
   padding-bottom: 150px;
 }
 
-.example__content1 h2{
+.example__content1 h2 {
   font-size: 48px;
 }
 
-.example__content1 h3{
+.example__content1 h3 {
   font-size: 18px;
 }
 
 
-.example__content2 p{
+.example__content2 p {
   font-size: 18px;
   color: rgba(5, 0, 56, 0.6);
 }
 
-.example__content2 h2{
+.example__content2 h2 {
   font-size: 48px;
 }
 
 
-.example__content1 p{
+.example__content1 p {
   font-size: 18px;
 }
 
@@ -276,7 +284,8 @@ ul.navigation li {
 
 /* Style the buttons inside the tab */
 .tab button {
-  background-color: #ffffff;;
+  background-color: #ffffff;
+  ;
   float: left;
   border: none;
   outline: none;
@@ -320,85 +329,250 @@ ul.navigation li {
   border-top: none;
 }
 
-.tabcontent a{
+.tabcontent a {
   color: #4262FF;
   text-decoration: underline;
 }
 
-.characteristics{
+.characteristics {
   margin: 0 auto;
   background-color: #FFD02F;
-  text-align:center;
+  text-align: center;
 }
 
 
 
-.block__characteristics{
+.block__characteristics {
   display: grid;
-  grid-template-areas: "content2 content3 content4" 
-                       "content5 content6 content7";           
-  grid-template-columns: 1fr 1fr 1fr;  
+  grid-template-areas: "content2 content3 content4"
+    "content5 content6 content7";
+  grid-template-columns: 1fr 1fr 1fr;
   grid-template-rows: 1fr 1fr;
   align-items: center;
   padding: 5px;
   width: 1120px;
-  max-height: 1100px ;
+  max-height: 1100px;
   grid-column-gap: 40px;
   grid-row-gap: 150px;
   padding-bottom: 100px;
 }
 
-.block__characteristics img{
+.block__characteristics img {
   margin: 0 auto;
 }
-.characteristics h1{
+
+.characteristics h1 {
   font-size: 48px;
   text-align: center;
-  align-self: center; 
+  align-self: center;
 }
 
-.block__characteristics h2{
+.block__characteristics h2 {
   font-size: 18px;
   justify-self: center;
 }
 
-.block__characteristics p{
+.block1 p {
   font-size: 18px;
   text-align: center;
   text-decoration: underline;
 }
 
-.characteristics .block1{
+.characteristics .block1 {
   max-width: 525px;
   margin: 0 auto;
   text-align: center;
   padding: 118px 0px 118px 0px;
-  
-}
-.characteristics .block2{
-  grid-area: content2;
-  height: 100%;   
 
 }
-.characteristics .block3{
+
+.characteristics .block2 {
+  grid-area: content2;
+  height: 100%;
+
+}
+
+.characteristics .block3 {
   grid-area: content3;
   height: 100%;
   justify-self: center;
 }
-.characteristics .block4{
+
+.characteristics .block4 {
   grid-area: content4;
   height: 100%;
 }
-.characteristics .block5{
+
+.characteristics .block5 {
   grid-area: content5;
   height: 100%;
 }
-.characteristics .block6{
+
+.characteristics .block6 {
   grid-area: content6;
   height: 100%;
   justify-self: center;
 }
-.characteristics .block7{
+
+.characteristics .block7 {
   grid-area: content7;
   height: 100%;
+}
+
+.reviews__settings {
+  text-align: center;
+  margin: 0 auto;
+  padding: 118px 0px 155px 0px;
+
+}
+
+.reviews {
+  padding-top: 100px;
+  display: flex;
+  text-align: left;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.reviews__settings h1 {
+  font-size: 48px;
+  padding-bottom: 20px;
+}
+
+.reviews h2 {
+  padding-top: 35px;
+  color: #0500388f;
+  font-size: 18px;
+  padding-bottom: 60px;
+  max-width: 285px;
+}
+
+.reviews h3 {
+  color: #0500388f;
+  font-size: 14px;
+}
+
+.history {
+  width: 264px;
+  height: 46px;
+  color: #4262FF;
+  border: 1px solid #4262FF;
+  border-radius: 24px;
+  text-align: center;
+  font-size: 18px;
+  background-color: #ffffff;
+}
+
+
+
+.reviews img {
+  float: left;
+  padding: 5px;
+}
+
+.users {
+  background: #050038;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  margin: 0 auto;
+  padding: 120px 230px;
+  margin-bottom: 120px;
+}
+
+.users h1 {
+  font-size: 48px;
+  color: #FFFFFF;
+}
+
+.users h2 {
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.6);
+  padding-top: 20px;
+}
+
+.users p {
+  text-decoration: underline;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.6);
+  padding-bottom: 40px;
+}
+
+.users .registration {
+  width: 251px;
+  height: 48px;
+  font-size: 18px;
+  background: #4262FF;
+  border: 1px solid #4262FF;
+  border-radius: 32px;
+  color: #FFFFFF;
+  margin: 0 auto;
+}
+
+footer {
+  padding: 40px 20px;
+  background-color: #050038;
+}
+
+.columns {
+  display: flex;
+  justify-content: space-between;
+}
+
+.columns h1 {
+  color: #FFFFFF;
+  font-size: 18px;
+  padding-bottom: 24px;
+}
+
+.columns p {
+  color: #FFFFFF;
+  font-size: 15px;
+  padding-bottom: 7px;
+}
+
+.columns {
+  padding-bottom: 100px;
+}
+
+.line {
+  background-color: #9B99AF;
+  width: 1160px;
+  height: 1px;
+  margin: 0 auto;
+}
+
+.links {
+  padding-top: 90px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.svg_li {
+  display: flex;
+}
+
+.svg_li a {
+  padding: 10px;
+}
+
+.text_li {
+  display: flex;
+}
+
+.text_li p {
+  padding: 0px 20px;
+  color: #FFFFFF;
+  font-size: 16px;
+}
+
+.qualitymark {
+  display: flex;
+  padding-top: 30px;
+  padding-bottom: 40px;
+}
+
+.qualitymark a {
+  padding: 0px 10px;
 }
