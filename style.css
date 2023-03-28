@@ -1,3 +1,4 @@
+
 /* Указываем box sizing */
 *,
 *::before,
@@ -500,6 +501,7 @@ ul.navigation li {
   float: left;
   padding: 5px;
 }
+
 
 .users {
   background: #050038;
