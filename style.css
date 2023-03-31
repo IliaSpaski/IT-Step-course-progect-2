@@ -1,10 +1,10 @@
-
 /* Указываем box sizing */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
 }
+
 /* Убираем внутренние отступы */
 ul[class],
 ol[class] {
@@ -120,13 +120,13 @@ select {
 }
 
 @media screen and (max-width: 720px) {
-    .container {
-      --container-width: 720px;
-      max-width: var(--container-width);
-      padding: 0px 40px 0px 40px;
-      margin: 0 auto;
-      text-align: center;
-    }
+  .container {
+    --container-width: 720px;
+    max-width: var(--container-width);
+    padding: 0px 40px 0px 40px;
+    margin: 0 auto;
+    text-align: center;
+  }
 }
 
 ul.navigation li {
@@ -172,6 +172,7 @@ ul.navigation li {
   display: flex;
   align-items: center;
 }
+
 @media screen and (max-width: 950px) {
   .introduction {
     display: flex;
@@ -179,21 +180,25 @@ ul.navigation li {
     height: 100%;
   }
 }
+
 @media screen and (max-width: 950px) {
-  .post-1{
+  .post-1 {
     text-align: center;
   }
 }
+
 .post-1 h1 {
   max-width: 285px;
   font-size: 48px;
 }
+
 @media screen and (max-width: 950px) {
   .post-1 h1 {
     text-align: center;
     max-width: none;
   }
 }
+
 .post-1 p {
   max-width: 424px;
   font-size: 18px;
@@ -206,6 +211,7 @@ ul.navigation li {
     max-width: none;
   }
 }
+
 .post-1 .description {
   padding-bottom: 50px;
 }
@@ -252,6 +258,7 @@ ul.navigation li {
   display: flex;
   justify-content: center;
 }
+
 @media screen and (max-width: 950px) {
   .post-2 {
     margin-right: 5px;
